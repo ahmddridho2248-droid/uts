@@ -1,0 +1,82 @@
+body {
+      font-family: "Comic Sans MS", cursive, sans-serif;
+      background-color: #fff;
+      color: #000;
+      margin: 40px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    nav {
+      text-align: right;
+      margin-bottom: 20px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: blue;
+      margin-left: 5px;
+    }
+
+    .info {
+      margin-bottom: 25px;
+      line-height: 1.6;
+    }
+
+    .form-container {
+      border: 2px solid #000;
+      padding: 20px;
+      width: 600px;
+      border-radius: 5px;
+      background-color: #BBC863;
+    }
+
+    .form-container legend {
+      font-weight: bold;
+      padding: 0 10px;
+      background-color: aqua;
+    }
+
+    .datamahasiswa {
+      margin-bottom: 15px;
+      display: flex;
+      align-items: center;
+    }
+
+    .datamahasiswa label {
+      width: 120px;
+      font-weight: bold;
+    }
+
+    input[type="text"],
+    select {
+      width: 250px;
+      padding: 5px;
+      border: 1px solid #000;
+      border-radius: 3px;
+    }
+
+    .program {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      font-size: 12px;
+    }
+
+    button {
+      margin-top: 10px;
+      padding: 5px 15px;
+      border: 2px solid #000;
+      background-color: #FFbdbd;
+      cursor: pointer;
+      border-radius: 4px;
+      font-weight: bold;
+      box-shadow: 4px 4px 0px #000; 
+    }
+
+    button:hover {
+      background-color: #f0f0f0;
+    }

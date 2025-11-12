@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistem Informasi Seminar Tugas Akhir - SISTA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Sistem Informasi Seminar Tugas Akhir - SISTA</h1>
+
+  <nav>
+    <a href="#">Home</a> › 
+    <a href="#">Jadwal</a> › 
+    <a href="#">Detail Jadwal</a> › 
+    Daftar Peserta
+  </nav>
+
+  <div class="info">
+    <p><strong>Mahasiswa Seminar :</strong> Diego Armando (0102002)</p>
+    <p><strong>Judul :</strong> Rancang Bangun Aplikasi Seminar Tugas Akhir Berbasis Web Menggunakan MVC Framework</p>
+    <p><strong>Waktu :</strong> Senin, 4 Januari 2021, 10:00</p>
+  </div>
+
+  <fieldset class="form-container">
+    <legend>Form Peserta Seminar</legend>
+
+    <div class="datamahasiswa">
+      <label for="nim">NIM :</label>
+      <input type="text" id="nim" name="nim">
+    </div>
+
+    <div class="datamahasiswa">
+      <label for="nama">Nama :</label>
+      <input type="text" id="nama" name="nama">
+    </div>
+
+    <div class="datamahasiswa">
+      <label for="prodi">Prodi :</label>
+      <select id="prodi" name="prodi">
+        <option>Sistem Informasi</option>
+        <option>Teknik Informatika</option>
+        <option>Manajemen Informatika</option>
+      </select>
+    </div>
+
+    <div class="datamahasiswa">
+      <label>Program :</label>
+      <div class="program">
+        <label><input type="radio" name="program"> D3</label>
+        <label><input type="radio" name="program"> S1</label>
+        <label><input type="radio" name="program"> S1 Fast Trackt</label>
+        <label><input type="radio" name="program"> S2</label>
+      </div>
+    </div>
+
+    <button>Daftar</button>
+  </fieldset>
+</body>
+</html>
